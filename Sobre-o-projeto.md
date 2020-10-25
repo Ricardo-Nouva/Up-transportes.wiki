@@ -1,0 +1,1 @@
+Desenvolvido parcialmente por Ricardo Muniz, Up transporte visa ser um clone do aplicativo popular "Uber" que tem como proposta principal ser um serviço que liga motoristas com passageiros. Baseado em Java Android, Firebase database e GCP e outros serviços integrados como google maps em tempo real.
